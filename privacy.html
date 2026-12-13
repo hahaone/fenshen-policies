@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>分身个人试用隐私政策</title><style>:root{color-scheme:light dark;font:17px/1.8 -apple-system,BlinkMacSystemFont,"Noto Sans CJK SC",sans-serif}body{max-width:44rem;margin:0 auto;padding:2rem 1.25rem 4rem}h1{font-size:1.65rem;line-height:1.35}h2{font-size:1.18rem;margin-top:1.7em}p,li{overflow-wrap:anywhere}a{color:#2366a5;text-underline-offset:3px}@media(prefers-color-scheme:dark){a{color:#91caff}}</style><main>
+<h1>分身个人试用隐私政策</h1>
+<p>生效日期为 2026 年 12 月 13 日。本政策适用于乐奇眼镜上的「分身」个人邀请试用。数据处理者为「分身」项目维护者 <a href="https://github.com/hahaone">hahaone</a>。你可以在首次配对前决定是否授权，也可以在使用后撤销授权。</p>
+<h2>账号授权与设备登记</h2>
+<p>选择免输码恢复时，乐奇授权接口可返回账号标识、一次性校验码、昵称、头像、手机号及授权状态。分身使用账号标识和校验码完成校验，并在需要时提示授权。应用忽略昵称、头像和手机号。</p>
+<p>眼镜在本智能体的隔离存储中保存随机安装标识，按服务地址与模式区分。眼镜通过 HTTPS 将安装标识、账号标识及一次性码传给分身服务。分身服务将账号标识和一次性码提交给乐奇核验。乐奇一次性码在五分钟内有效，校验成功后失效。分身不将这些原值写入账号登记记录或日志，也不将其作为问题内容交给模型。</p>
+<p>分身服务在项目外的私人目录保存账号与安装标识的组合摘要、内部设备及管理者标识，以便下一次识别已批准设备。该登记保留至管理者撤销或移除登记存储。用于问答的短期凭据只在眼镜运行内存中保存，服务端保存凭据摘要及期限。凭据最长为一天，并受管理凭据及当前批次到期时间限制。清除智能体本地数据会移除安装标识。要一并取消服务端登记，请在管理端撤销设备。</p>
+<h2>问答、画面与记忆</h2>
+<p>仅在你启动相应操作后，分身才调用宿主的语音识别、相机或连续画面功能。宿主的权限、采集和系统相册行为由乐奇管理。联网问答会向自有服务发送识别出的文字和当次选取的画面。在真实模型模式，这些内容以及经你确认并允许用于本轮的记忆可发送给 OpenAI API。账号恢复本身不拍照、录音或调用模型。</p>
+<p>分身服务在内存中处理临时会话与上传的画面。结束操作后客户端请求清理，断网时由服务端过期机制回收，当前配置的临时会话有效期为十五分钟。主动保存的记忆候选、来源与版本保存在维护者控制的私人记忆库，供你跨会话使用，直至删除。你可审阅候选、确认并限定用途、更正或删除。删除的条目退出后续问答检索，服务保留防止旧请求复活记录所需的删除标记。各批试用单独保留调用次数、费用预留、汇总用量和服务运行状态，用于核对费用及故障。批次结束后由维护者管理和清理这些记录，目前未设置自动删除日期。</p>
+<h2>服务提供方</h2>
+<p>乐奇处理宿主授权、语音识别、取景以及账号校验。联网请求经 HTTPS 到达维护者运行的服务，当前试用使用 Tailscale Funnel 提供网络入口。真实问答使用 OpenAI API，分身设置关闭响应存储。按 OpenAI 公开说明，常规 API 滥用监控日志默认可保留最多三十天，法律等情形可能需要更久。服务提供方可能在你所在地区以外处理数据，本试用未指定单一数据驻留地区。<a href="https://open.rokid.com/aiui/guide/account/authorization?lang=zh-CN&amp;version=0.21.0">乐奇账号授权说明</a> · <a href="https://developers.openai.com/api/docs/guides/your-data">OpenAI API 数据控制</a></p>
+<p>本协议和政策的公开网页由 GitHub Pages 托管。打开网页时，GitHub 会接收访问所需的网络信息。眼镜的配对和问答请求使用独立的分身服务。<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 隐私声明</a></p>
+<h2>你的控制方式</h2>
+<ul><li>在「分身」停止交互，或仅使用本机工具。</li><li>在手机管理端审阅、修订或删除记忆，并撤销指定设备。撤销设备不代替删除记忆。</li><li>在乐奇 App 的「主页 → 三方服务授权」管理乐奇账号授权。撤回后，新的账号校验无法完成。如需立即中止已发放的分身凭据，请同时在分身管理端撤销该眼镜。</li></ul>
+<p>如需查询、更正、删除个人数据或对处理方式提出异议，请通过试用邀请时的私下联系渠道联系维护者。也可在<a href="https://github.com/hahaone/fenshen-policies/issues">公开联系页</a>仅提出联系请求，个人数据请通过私下渠道提供。试用范围与操作约定见<a href="https://hahaone.github.io/fenshen-policies/">分身个人试用用户协议</a>。</p>
+</main></html>
